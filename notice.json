@@ -1,0 +1,32 @@
+{
+  "notice": {
+    "enabled": false,
+    "title": "렙티케어 안내",
+    "message": "반려동물 급여·케어 브리핑 알림"
+  },
+  "bannerTop": [
+    {
+      "enabled": false,
+      "badge": "AD",
+      "title": "",
+      "description": "",
+      "imageUrl": "",
+      "linkUrl": ""
+    }
+  ],
+  "bannerBottom": [
+    {
+      "enabled": false,
+      "badge": "AD",
+      "title": "",
+      "description": "",
+      "imageUrl": "",
+      "linkUrl": "",
+      "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+    }
+  ],
+  "support": {
+    "openChatUrl": "",
+    "label": "건의사항 · 버그 제보 · 문의 (오픈카톡)"
+  }
+}
