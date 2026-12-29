@@ -1,8 +1,8 @@
 {
   "notice": {
-    "enabled": false,
-    "title": "",
-    "message": ""
+    "enabled": true,
+    "title": "테스트",
+    "message": "테스트"
   },
   "bannerTop": [
     {
