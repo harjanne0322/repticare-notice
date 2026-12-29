@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>개인정보처리방침 · 렙티케어 (Repticare)</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif;
+        background: #f8fafc;
+        color: #1e293b;
+        line-height: 1.7;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 32px 20px 64px;
+      }
+      .card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 20px;
+        padding: 28px 24px;
+        box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 22px;
+        color: #0f172a;
+      }
+      .meta {
+        font-size: 13px;
+        color: #64748b;
+        margin-bottom: 24px;
+      }
+      h2 {
+        margin: 24px 0 8px;
+        font-size: 16px;
+        color: #15803d;
+      }
+      p, li {
+        font-size: 14px;
+        color: #334155;
+      }
+      ul {
+        padding-left: 20px;
+        margin: 8px 0;
+      }
+      .box {
+        background: #f0fdf4;
+        border: 1px solid #bbf7d0;
+        border-radius: 12px;
+        padding: 14px 16px;
+        font-size: 13px;
+        color: #166534;
+        margin: 16px 0;
+      }
+      a {
+        color: #15803d;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="card">
+        <h1>렙티케어 (Repticare) 개인정보처리방침</h1>
+        <p class="meta">시행일: 2026년 12월 29일 · 서비스 주소: https://repticare.reptipass.kr</p>
+
+        <div class="box">
+          <strong>핵심 요약:</strong> 렙티케어(Repticare)는 회원가입이나 로그인을 요구하지 않으며,
+          사용자가 입력한 모든 반려 파충류 정보와 급여·체중 기록은 외부 서버가 아닌
+          <strong>사용자 본인의 기기 내부에만 저장</strong>됩니다.
+        </div>
+
+        <h2>1. 수집하는 개인정보 항목 및 저장 방식</h2>
+        <p>
+          렙티케어는 이름, 이메일, 전화번호, 주소 등 개인을 식별할 수 있는 어떠한 개인정보도
+          직접 수집하거나 자체 서버에 저장하지 않습니다.
+        </p>
+        <ul>
+          <li>
+            <strong>사용자 입력 데이터 (로컬 전용):</strong> 개체 정보, 급여 규칙, 체중 기록,
+            급여 완료 내역, 알림 설정은 모두 사용자의 단말기 내부 저장소(LocalStorage 및 기기 공용
+            <code>Documents/Repticare</code> 자동 백업 폴더)에만 보관됩니다.
+          </li>
+          <li>
+            <strong>비식별 이용 통계 (Google Analytics 4):</strong> 앱 안정성 개선 및 제휴 배너
+            클릭 통계 확인을 위해 Google Analytics 4(GA4)를 사용하며, IP 익명화(<code>anonymize_ip</code>)가
+            적용된 비식별 방문 통계 및 배너 클릭 이벤트만 수집됩니다.
+          </li>
+        </ul>
+
+        <h2>2. 앱 권한 사용 안내</h2>
+        <ul>
+          <li>
+            <strong>알림 권한 (POST_NOTIFICATIONS / SCHEDULE_EXACT_ALARM):</strong> 사용자가 설정한
+            시각에 데일리 급여·케어 로컬 알림을 발송하기 위한 용도로만 사용됩니다.
+          </li>
+          <li>
+            <strong>저장소 접근 (Documents/Repticare):</strong> 앱 삭제 또는 기기 변경 시 데이터
+            유실을 방지하기 위한 로컬 자동 백업 및 JSON 파일 내보내기·복원 기능에만 사용됩니다.
+          </li>
+          <li>
+            <strong>인터넷 권한 (INTERNET):</strong> 공지사항 및 제휴 배너 정보(<code>notice.json</code>)
+            조회 및 익명 통계(GA4) 전송에만 사용됩니다.
+          </li>
+        </ul>
+
+        <h2>3. 개인정보의 제3자 제공 및 외부 링크</h2>
+        <p>
+          렙티케어는 사용자의 개인정보를 외부에 판매하거나 제3자에게 제공하지 않습니다.
+          다만 앱 내 공지사항·제휴 배너·문의 버튼을 통해 외부 웹사이트(쿠팡 파트너스, 네이버,
+          카카오톡 오픈채팅 등)로 이동할 수 있으며, 이동한 외부 서비스의 개인정보 처리는
+          해당 서비스의 개인정보처리방침을 따릅니다.
+        </p>
+
+        <h2>4. 데이터 삭제 및 관리 방법</h2>
+        <p>
+          모든 케어 데이터는 사용자 기기에만 저장되므로, 앱 삭제 또는 기기 내 앱 데이터 삭제 및
+          <code>Documents/Repticare</code> 백업 파일 삭제를 통해 사용자가 언제든 직접 모든 데이터를
+          완전히 삭제할 수 있습니다.
+        </p>
+
+        <h2>5. 아동의 개인정보 보호</h2>
+        <p>
+          렙티케어는 만 14세 미만 아동을 포함한 모든 사용자의 개인식별정보를 수집하지 않습니다.
+        </p>
+
+        <h2>6. 개인정보 보호책임자 및 문의처</h2>
+        <ul>
+          <li><strong>서비스명:</strong> 렙티케어 (Repticare)</li>
+          <li><strong>운영자 이메일:</strong> <a href="mailto:koreanori4136@gmail.com">koreanori4136@gmail.com</a></li>
+        </ul>
+
+        <h2>7. 개인정보처리방침 변경</h2>
+        <p>
+          본 방침은 법령 또는 서비스 변경에 따라 수정될 수 있으며, 변경 시 본 페이지
+          (<code>https://repticare.reptipass.kr/privacy.html</code>)를 통해 공지합니다.
+        </p>
+      </div>
+    </main>
+  </body>
+</html>
